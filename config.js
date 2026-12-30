@@ -3,5 +3,5 @@
    clientId — OAuth Client ID tạo trong Google Cloud Console (kết thúc bằng .apps.googleusercontent.com) */
 window.VIVU_CFG = {
   api: "",
-  clientId: ""
+  clientId: "703927572070-bkumg9g6cipv60qgno1jd88vgib08hlp.apps.googleusercontent.com"
 };
